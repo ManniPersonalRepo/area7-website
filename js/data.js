@@ -78,7 +78,7 @@ window.AREA7 = {
           items: [
             {
               id: "carwash-car-wash",
-              name: "Car Wash",
+              name: "Exterior Wash Only",
               description: "Clean. Shine. Protect.",
               price: 29,
               priceLabel: "Starts from $29",
@@ -88,11 +88,11 @@ window.AREA7 = {
             },
             {
               id: "carwash-external-internal-wash",
-              name: "External & Internal Wash",
+              name: "Exterior and Interior Wash",
               description: "Fresh inside. Spotless out.",
               price: 60,
               priceLabel: "Starts from $60",
-              includes: ["Everything in Car Wash", "Interior vacuum", "Dashboard & console wipe", "Interior windows", "Tyre shine", "Air freshener"],
+              includes: ["Everything in Exterior Wash Only", "Interior vacuum", "Dashboard & console wipe", "Interior windows", "Tyre shine", "Air freshener"],
               tags: [],
               available: true
             },
@@ -102,7 +102,7 @@ window.AREA7 = {
               description: "Details that matter.",
               price: 120,
               priceLabel: "Starts from $120",
-              includes: ["Everything in External & Internal Wash", "Interior deep clean", "Leather/vinyl clean", "Dashboard & console detail", "Tyre shine", "Air freshener"],
+              includes: ["Everything in Exterior and Interior Wash", "Interior deep clean", "Leather/vinyl clean", "Dashboard & console detail", "Tyre shine", "Air freshener"],
               tags: [],
               available: true
             },
